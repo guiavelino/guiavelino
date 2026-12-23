@@ -45,9 +45,9 @@ System Design · Distributed Systems · Microservices · REST APIs · Event-Driv
 **Frontend**
 
 <p><img alt="React.js" src="https://img.shields.io/badge/React.js-147C92?style=flat-square&logo=react&logoColor=white" height="24" />
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-222831?style=flat-square&logo=nextdotjs&logoColor=white" height="24" /></p>
-
-TypeScript · JavaScript
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-222831?style=flat-square&logo=nextdotjs&logoColor=white" height="24" />
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="24" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-A68605?style=flat-square&logo=javascript&logoColor=white" height="24" /></p>
 
 **Data & Messaging**
 
@@ -55,9 +55,9 @@ TypeScript · JavaScript
 <img alt="Redis" src="https://img.shields.io/badge/Redis-B43131?style=flat-square&logo=redis&logoColor=white" height="24" />
 <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-237A4A?style=flat-square&logo=mongodb&logoColor=white" height="24" />
 <img alt="MySQL" src="https://img.shields.io/badge/MySQL-3B7390?style=flat-square&logo=mysql&logoColor=white" height="24" />
-<img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-C65F10?style=flat-square&logo=rabbitmq&logoColor=white" height="24" /></p>
-
-Amazon SQS · Amazon SNS
+<img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-C65F10?style=flat-square&logo=rabbitmq&logoColor=white" height="24" />
+<img alt="Amazon SQS" src="https://img.shields.io/badge/Amazon%20SQS-BC3973?style=flat-square&logo=amazonsqs&logoColor=white" height="24" />
+<img alt="Amazon SNS" src="https://img.shields.io/badge/Amazon%20SNS-BC3973?style=flat-square&logo=amazonsns&logoColor=white" height="24" /></p>
 
 **Cloud & DevOps**
 
@@ -68,9 +68,8 @@ Amazon SQS · Amazon SNS
 <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" height="24" />
 <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-365C88?style=flat-square&logo=githubactions&logoColor=white" height="24" />
 <img alt="GitLab CI" src="https://img.shields.io/badge/GitLab%20CI-B4542B?style=flat-square&logo=gitlab&logoColor=white" height="24" />
-<img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-B46733?style=flat-square&logo=argo&logoColor=white" height="24" /></p>
-
-ECS · S3 · Lambda · API Gateway · RDS · CloudFront · VPC · ECR · EC2 · CI/CD
+<img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-B46733?style=flat-square&logo=argo&logoColor=white" height="24" />
+<img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-455A76?style=flat-square" height="24" /></p>
 
 **Testing & Observability**
 
@@ -79,9 +78,10 @@ ECS · S3 · Lambda · API Gateway · RDS · CloudFront · VPC · ECR · EC2 · 
 <img alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-6669A8?style=flat-square&logo=php&logoColor=white" height="24" />
 <img alt="Grafana" src="https://img.shields.io/badge/Grafana-C56A21?style=flat-square&logo=grafana&logoColor=white" height="24" />
 <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-C74A2A?style=flat-square&logo=prometheus&logoColor=white" height="24" />
-<img alt="Datadog" src="https://img.shields.io/badge/Datadog-7953B4?style=flat-square&logo=datadog&logoColor=white" height="24" /></p>
-
-CloudWatch · Better Stack · New Relic
+<img alt="Datadog" src="https://img.shields.io/badge/Datadog-7953B4?style=flat-square&logo=datadog&logoColor=white" height="24" />
+<img alt="CloudWatch" src="https://img.shields.io/badge/CloudWatch-B73A6B?style=flat-square&logo=amazoncloudwatch&logoColor=white" height="24" />
+<img alt="Better Stack" src="https://img.shields.io/badge/Better%20Stack-434D70?style=flat-square&logo=betterstack&logoColor=white" height="24" />
+<img alt="New Relic" src="https://img.shields.io/badge/New%20Relic-12805C?style=flat-square&logo=newrelic&logoColor=white" height="24" /></p>
 
 **AI-Assisted Engineering**
 
