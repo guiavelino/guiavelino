@@ -1,39 +1,34 @@
-<h1 align="left">Hello, I'm Guilherme Avelino 👋</h1>
+# Hey, I'm Guilherme Avelino 👋
 
-<p align="left">
-Senior Full Stack Engineer focused on building scalable, reliable, and cloud-native applications. I work with modern front-end architectures, distributed back-end systems, and multi-cloud environments across AWS, GCP, and Azure, designing solutions ready for real production workloads. Here you will find personal projects, technical experiments, and part of my continuous evolution as a software engineer, with strong emphasis on architecture, DevOps practices, and performance.
+**Senior Software Engineer | Distributed Systems · Software Architecture · Cloud Engineering**
+
+I'm a Senior Software Engineer with 6+ years of experience specializing in distributed systems, software architecture, and system design.
+
+My expertise includes microservices, event-driven and serverless architectures, REST APIs, multi-tenant platforms, and cloud-native infrastructure across B2B SaaS, fintech, healthcare, e-commerce, and digital media.
+
+I combine hands-on engineering with technical leadership, focusing on scalability, reliability, performance optimization, and cloud cost efficiency.
+
+<p>
+  <a href="https://www.linkedin.com/in/guiavelino/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:guilhermeavelino1@outlook.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 </p>
 
-<br />
+## Technical Expertise
 
-<h2 align="left">⚙️ Tech Stack</h2>
+| Area | Technologies & Practices |
+| --- | --- |
+| **Backend** | TypeScript, JavaScript, Node.js, NestJS, PHP, Laravel |
+| **Frontend** | React.js, Next.js, TypeScript, JavaScript |
+| **Software Architecture** | System Design, Distributed Systems, Microservices, REST APIs, Event-Driven Architecture, Multi-Tenancy, Serverless, CQRS |
+| **Databases & Messaging** | PostgreSQL, Redis, MongoDB, MySQL, RabbitMQ, Amazon SQS, Amazon SNS |
+| **Cloud & DevOps** | AWS (ECS, S3, Lambda, API Gateway, RDS, CloudFront, VPC, ECR, EC2), GCP, Azure, Docker, Kubernetes, CI/CD, GitHub Actions, GitLab CI, Argo CD |
+| **Testing & Observability** | Jest, Playwright, PHPUnit, Grafana, Prometheus, Datadog, CloudWatch, Better Stack, New Relic |
+| **AI-Assisted Engineering** | Claude Code, OpenAI Codex, AI Agents, LLMs, Model Context Protocol (MCP), Spec-Driven Development (SDD) |
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" width="52" alt="nextjs logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" width="52" alt="react logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" width="52" alt="typescript logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" width="52" alt="nodejs logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" width="52" alt="nestjs logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" width="52" alt="php logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" width="52" alt="php logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" width="52" alt="docker logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" width="52" alt="mysql logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" width="52" alt="postgresql logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" width="52" alt="mongodb logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" width="52" alt="aws logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" width="52" alt="gcp logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" width="52" alt="azure logo" />
-</div>
+## AWS Certifications
 
-<br />
-
-<h2 align="left">🌐 Connect with me</h2>
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/guiavelino/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-  </a>
-  <a href="https://www.instagram.com/guiavelinosouza/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo" />
-  </a>
-</div>
+<p align="left">
+  <a href="https://www.credly.com/badges/630ada68-0481-41a6-9645-537c0c245e23"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" width="120" /></a>
+  <a href="https://www.credly.com/badges/ae35bcb0-cd18-4e62-a42c-d9a98aac0d8d"><img src="https://images.credly.com/size/340x340/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" alt="AWS Certified Developer – Associate" width="120" /></a>
+  <a href="https://www.credly.com/badges/e5dddf5e-2744-4cd7-b070-74e68b2becbe"><img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="120" /></a>
+</p>
