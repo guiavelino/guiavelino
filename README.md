@@ -6,8 +6,8 @@
 
 **Distributed Systems · Software Architecture · Cloud Engineering**
 
-<a href="https://www.linkedin.com/in/guiavelino/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:guilhermeavelino1@outlook.com"><img alt="Email" src="https://img.shields.io/badge/Email-475569?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/guiavelino/"><img alt="LinkedIn" width="115" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0id2hpdGUiLz48cGF0aCBmaWxsPSIjMEE2NkMyIiBkPSJNNSA5aDN2MTBINXptMS41LTVhMS43IDEuNyAwIDEgMSAwIDMuNCAxLjcgMS43IDAgMCAxIDAtMy40ek0xMCA5aDN2MS40QzE0IDkuNCAxNSA5IDE2LjUgOSAxOSA5IDIwIDEwLjcgMjAgMTN2NmgtM3YtNWMwLTEuNS0uNC0yLjMtMS44LTIuMy0xLjUgMC0yLjIgMS0yLjIgMi41VjE5aC0zeiIvPjwvc3ZnPg%3D%3D&logoWidth=16" /></a>&nbsp;&nbsp;
+<a href="mailto:guilhermeavelino1@outlook.com"><img alt="Email me" width="121" src="https://img.shields.io/badge/Email%20me-475569?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNiIgcng9IjMiLz48cGF0aCBkPSJtMyA2IDkgNyA5LTciLz48L3N2Zz4%3D&logoWidth=16" /></a>
 
 </div>
 
